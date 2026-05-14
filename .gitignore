@@ -1,0 +1,12 @@
+*.exe
+*.dll
+*.so
+*.dylib
+bin/
+*.test
+*.out
+coverage.txt
+.idea/
+.vscode/
+*.swp
+.DS_Store
